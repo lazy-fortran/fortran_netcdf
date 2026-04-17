@@ -1,0 +1,9 @@
+build/
+*.o
+*.mod
+*.smod
+*.a
+tests/*_1
+tests/*_2
+tests/*.nc
+/tmp/
